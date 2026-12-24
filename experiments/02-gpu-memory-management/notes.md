@@ -249,7 +249,7 @@ Experiment configuration:
 - Total device allocation: 64 bytes
 - Operation: Multiply each input element by 2.
 
-Functional execution and validation results remain pending.
+Functional execution and validation: PASS. All eight output elements matched the expected results.
 
 ## 8. Host-Device Data Transfers
 
@@ -356,7 +356,7 @@ For accurate benchmarking, kernel warm-up, synchronization and repeated measurem
 
 We should distinguish kernel execution time from total application time, which can also include CPU processing, memory allocation and data transfers.
 
-Implementation and measurement remain pending.
+The CUDA Events timing workflow was implemented and measured in the transfer benchmark; the recorded measurements appear in the experiment README and CSV results.
 
 ## 10. Performance Observations
 
@@ -489,4 +489,4 @@ CUDA event timing: Completed.
 
 Performance analysis: Completed.
 
-Experiment 02: Functionally completed.
+Experiment 02: Completed — allocation, transfer timing, validation and performance observations documented.

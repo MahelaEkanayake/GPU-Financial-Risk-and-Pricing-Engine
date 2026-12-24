@@ -1,0 +1,87 @@
+===== 1000000 paths =====
+CPU Monte Carlo European Option Pricing
+----------------------------------------
+Model: Geometric Brownian Motion (one time step)
+Spot price (S0)             : 100.00000000
+Strike price (K)            : 100.00000000
+Risk-free rate (r)          : 0.05000000
+Volatility (sigma)          : 0.20000000
+Maturity (T, years)         : 1.00000000
+Simulation paths            : 1000000
+Random seed                 : 20261224
+Execution time              : 0.02663353 s
+Simulation throughput       : 37546662.05293283 paths/s
+
+European call option
+  Monte Carlo price          : 10.43477901
+  Standard error             : 0.01469991
+  Black-Scholes reference    : 10.45058357
+  Absolute pricing error     : 0.01580456
+  Error / standard error     : 1.07514714
+
+European put option
+  Monte Carlo price          : 5.56826521
+  Standard error             : 0.00865947
+  Black-Scholes reference    : 5.57352602
+  Absolute pricing error     : 0.00526081
+  Error / standard error     : 0.60752104
+
+Numerical check: the Monte Carlo estimates should approach the Black-Scholes values as the path count increases. The error / standard-error values describe sampling error; they are not a deterministic pass/fail test.
+===== 5000000 paths =====
+CPU Monte Carlo European Option Pricing
+----------------------------------------
+Model: Geometric Brownian Motion (one time step)
+Spot price (S0)             : 100.00000000
+Strike price (K)            : 100.00000000
+Risk-free rate (r)          : 0.05000000
+Volatility (sigma)          : 0.20000000
+Maturity (T, years)         : 1.00000000
+Simulation paths            : 5000000
+Random seed                 : 20261224
+Execution time              : 0.11849811 s
+Simulation throughput       : 42194766.87505227 paths/s
+
+European call option
+  Monte Carlo price          : 10.43648577
+  Standard error             : 0.00657590
+  Black-Scholes reference    : 10.45058357
+  Absolute pricing error     : 0.01409780
+  Error / standard error     : 2.14385882
+
+European put option
+  Monte Carlo price          : 5.57176484
+  Standard error             : 0.00387022
+  Black-Scholes reference    : 5.57352602
+  Absolute pricing error     : 0.00176119
+  Error / standard error     : 0.45506052
+
+Numerical check: the Monte Carlo estimates should approach the Black-Scholes values as the path count increases. The error / standard-error values describe sampling error; they are not a deterministic pass/fail test.
+===== 10000000 paths =====
+CPU Monte Carlo European Option Pricing
+----------------------------------------
+Model: Geometric Brownian Motion (one time step)
+Spot price (S0)             : 100.00000000
+Strike price (K)            : 100.00000000
+Risk-free rate (r)          : 0.05000000
+Volatility (sigma)          : 0.20000000
+Maturity (T, years)         : 1.00000000
+Simulation paths            : 10000000
+Random seed                 : 20261224
+Execution time              : 0.22214495 s
+Simulation throughput       : 45015653.87852668 paths/s
+
+European call option
+  Monte Carlo price          : 10.44044572
+  Standard error             : 0.00465076
+  Black-Scholes reference    : 10.45058357
+  Absolute pricing error     : 0.01013785
+  Error / standard error     : 2.17982591
+
+European put option
+  Monte Carlo price          : 5.57212223
+  Standard error             : 0.00273748
+  Black-Scholes reference    : 5.57352602
+  Absolute pricing error     : 0.00140379
+  Error / standard error     : 0.51280340
+
+Numerical check: the Monte Carlo estimates should approach the Black-Scholes values as the path count increases. The error / standard-error values describe sampling error; they are not a deterministic pass/fail test.
