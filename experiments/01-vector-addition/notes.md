@@ -1,37 +1,41 @@
-# Experiment 01 - Learning Notes
+# Experiment 01 — Learning Journal
 
-This document records the theoretical concepts,
-implementation decisions, problems and observations
-encountered during the experiment.
-
-## 1. Parallel Computing
+## 1. Introduction to Parallel Computing
 
 Pending.
 
-## 2. GPU Architecture
+## 2. CPU Architecture
 
 Pending.
 
-## 3. CUDA Programming Model
+## 3. GPU Architecture
 
 Pending.
 
-## 4. Threads, Blocks and Grids
+## 4. CUDA Programming Model
 
 Pending.
 
-## 5. GPU Memory
+## 5. Threads, Blocks and Grids
 
 Pending.
 
-## 6. Kernel Execution
+## 6. Warps and Streaming Multiprocessors
 
 Pending.
 
-## 7. Experimental Observations
+## 7. GPU Memory Hierarchy
 
 Pending.
 
-## 8. Lessons Learned
+## 8. Kernel Execution
+
+Pending.
+
+## 9. Experimental Observations
+
+Pending.
+
+## 10. Lessons Learned
 
 Pending.

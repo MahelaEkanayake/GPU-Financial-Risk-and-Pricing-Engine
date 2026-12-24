@@ -1,26 +1,19 @@
-# Build directories
 build/
 cmake-build-*/
 
-# Compiled files
 *.o
 *.a
 *.so
 *.out
 
-# CUDA generated files
 *.cubin
 *.fatbin
 *.ptx
 
-# CMake
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 
-# Editors
 .vscode/
 .idea/
-
-# Operating system
 .DS_Store

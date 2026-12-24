@@ -1,22 +1,22 @@
-# Experiment 01 - CUDA Vector Addition
+# Experiment 01 — CUDA Vector Addition
 
-## Objective
+## 1. Objective
 
-Understand fundamental CUDA programming concepts
-by implementing vector addition.
+Understand fundamental GPU programming concepts by
+implementing vector addition using NVIDIA CUDA C++.
 
-## Learning Objectives
+## 2. Learning Objectives
 
-- Understand CPU versus GPU execution.
-- Understand CUDA kernels.
+- Understand parallel computing.
+- Understand CPU and GPU execution models.
 - Understand GPU threads.
-- Understand thread indexing.
-- Understand CUDA blocks and grids.
+- Understand CUDA thread indexing.
+- Understand blocks, grids and warps.
 - Understand host and device memory.
 - Understand CPU-GPU data transfers.
-- Understand CUDA kernel launches.
+- Implement and execute a CUDA kernel.
 
-## Problem Definition
+## 3. Problem Definition
 
 Given two input vectors:
 
@@ -27,20 +27,26 @@ Calculate:
 
 C[i] = A[i] + B[i]
 
-Each GPU thread will calculate one output element.
-
-## Implementation
+## 4. Implementation
 
 Pending.
 
-## Testing
+## 5. Functional Testing
 
 Pending.
 
-## Performance Analysis
+## 6. Performance Analysis
+
+Pending.
+
+## 7. Technical Observations
+
+Pending.
+
+## 8. Conclusion
 
 Pending.
 
 ## Status
 
-Not started.
+In progress.
