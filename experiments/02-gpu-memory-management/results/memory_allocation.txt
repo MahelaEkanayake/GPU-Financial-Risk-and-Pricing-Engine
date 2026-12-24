@@ -1,0 +1,20 @@
+Experiment 02.2 - CUDA Memory Allocation
+
+GPU: NVIDIA GeForce RTX 5060 Max-Q
+Architecture: Blackwell
+CUDA Toolkit: 13.5.79
+Target: SM 120
+
+Input elements: 8
+Data type: float
+Input allocation: 32 bytes
+Output allocation: 32 bytes
+Total allocation: 64 bytes
+
+Threads per block: 32
+Blocks: 1
+
+Operation: Multiply each element by 2
+
+Validation errors: 0
+Functional validation: PASS

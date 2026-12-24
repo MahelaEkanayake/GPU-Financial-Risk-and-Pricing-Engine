@@ -39,3 +39,8 @@ Each experiment contains:
 | 05 | GPU Random Number Generation | Planned |
 | 06 | Monte Carlo Simulation | Planned |
 | 07 | GPU Performance Optimization | Planned |
+
+## Status
+
+Architecture fundamentals studied.
+Ready for CUDA programming model experiments.
