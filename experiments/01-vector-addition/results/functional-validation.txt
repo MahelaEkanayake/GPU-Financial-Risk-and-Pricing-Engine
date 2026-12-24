@@ -1,0 +1,12 @@
+Experiment 01: CUDA Vector Addition
+
+GPU Architecture: Blackwell
+Compilation Target: SM 120
+CUDA Toolkit: 13.5.79
+
+Elements: 1048576
+Threads per block: 256
+Number of blocks: 4096
+Validation errors: 0
+
+Functional Validation: PASS
